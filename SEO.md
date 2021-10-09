@@ -1,0 +1,1 @@
+* [Link Whisper Free](https://wordpress.org/plugins/link-whisper/)
