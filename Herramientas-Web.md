@@ -1,0 +1,1 @@
+* [Generador Textos Legales](https://textos-legales.edgartamarit.com/)
