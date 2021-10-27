@@ -5,3 +5,4 @@ Welcome to the Interesantes wiki!
 * [Servidores y Hosting](https://github.com/WorkArea72/Interesantes/wiki/Servidores-y-Hosting)
 * [CSS Webs Recursos](https://github.com/WorkArea72/Interesantes/wiki/CSS-webs)
 * [Herramientas Web](https://github.com/WorkArea72/Interesantes/wiki/Herramientas-Web)
+* [Paleta de color desde una imagen](https://color.adobe.com/es/create/image)
