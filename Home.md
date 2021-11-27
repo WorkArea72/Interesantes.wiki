@@ -6,3 +6,4 @@ Welcome to the Interesantes wiki!
 * [CSS Webs Recursos](https://github.com/WorkArea72/Interesantes/wiki/CSS-webs)
 * [Herramientas Web](https://github.com/WorkArea72/Interesantes/wiki/Herramientas-Web)
 * [Paleta de color desde una imagen](https://color.adobe.com/es/create/image)
+* [Color Random](https://randomcolor.design/)
