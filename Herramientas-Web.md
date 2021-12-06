@@ -3,3 +3,4 @@
 * [Resizer IMG Bulk](https://bulkresizephotos.com/es)
 * [Generador de Sombras](https://box-shadow.art/?ref=webdesignernews.com)
 * [Emparejar Tipografías](https://www.fontpair.co/)
+* [Omatsuri](https://omatsuri.app/)
