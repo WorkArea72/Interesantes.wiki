@@ -7,3 +7,5 @@ Welcome to the Interesantes wiki!
 * [Herramientas Web](https://github.com/WorkArea72/Interesantes/wiki/Herramientas-Web)
 * [Paleta de color desde una imagen](https://color.adobe.com/es/create/image)
 * [Color Random](https://randomcolor.design/)
+* [Can I use] (https://caniuse.com/)
+* [Can I email] (https://www.caniemail.com/)
