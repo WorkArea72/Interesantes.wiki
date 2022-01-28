@@ -9,3 +9,4 @@ Welcome to the Interesantes wiki!
 * [Color Random](https://randomcolor.design/)
 * [Can I use](https://caniuse.com/)
 * [Can I email](https://www.caniemail.com/)
+* [GET WAVES](https://getwaves.io/)
