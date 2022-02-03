@@ -8,3 +8,4 @@
 * [Img diferentes formatos RRSS](https://pixelhunter.io/)
 * [Checklist Design](https://www.checklist.design/)
 * [Herramienta Online para Decorar Capturas de Pantalla](https://pika.rishimohan.me/)
+* [Aplicación para hacer capturas y poner texto, vídeo etc](https://shottr.cc/)
